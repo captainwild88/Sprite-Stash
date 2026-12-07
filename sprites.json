@@ -1,11 +1,12 @@
 {
   "source": "https://fortnite.gg/sprites",
-  "updated_at": "2026-12-06T08:34:10+00:00",
+  "updated_at": "2026-12-07T09:28:51+00:00",
   "count": 359,
   "seasons": {
     "41": "C7 S3",
     "42": "C7 S4",
     "43": "C7 MS",
+    "current": "Current",
     "44": "C8 S1"
   },
   "variants": {
