@@ -1,6 +1,6 @@
 {
   "source": "https://fortnite.gg/sprites",
-  "updated_at": "2026-12-09T12:22:22+00:00",
+  "updated_at": "2026-12-12T15:22:46+00:00",
   "count": 359,
   "seasons": {
     "41": "C7 S3",
@@ -238,7 +238,7 @@
     },
     {
       "id": "353",
-      "name": "Infinite Burdee",
+      "name": "Infinite Burdie",
       "parent": "Burdee",
       "parent_name": "Burdie",
       "rarity": "special",
