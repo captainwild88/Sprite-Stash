@@ -1,6 +1,6 @@
 {
   "source": "https://fortnite.gg/sprites",
-  "updated_at": "2026-12-18T06:16:12+00:00",
+  "updated_at": "2026-12-25T07:25:35+00:00",
   "count": 381,
   "seasons": {
     "41": "C7 S3",
@@ -373,7 +373,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Dr_Frozen_L.webp",
       "image": "images/361-T_Icon_BR_Creature_Sprite_Dr_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/361-frozen-stitchup"
@@ -453,7 +453,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Snowman_Frozen_L.webp",
       "image": "images/366-T_Icon_BR_Creature_Sprite_Snowman_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/366-frozen-snowbud"
@@ -485,7 +485,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Motorhead_Frozen_L.webp",
       "image": "images/368-T_Icon_BR_Creature_Sprite_Motorhead_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/368-frozen-fixem"
@@ -501,7 +501,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Assassin_Frozen_L.webp",
       "image": "images/369-T_Icon_BR_Creature_Sprite_Assassin_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/369-frozen-dirk"
@@ -517,7 +517,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Owl_Frozen_L.webp",
       "image": "images/370-T_Icon_BR_Creature_Sprite_Owl_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/370-frozen-specks"
@@ -533,7 +533,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Knight_Frozen_L.webp",
       "image": "images/371-T_Icon_BR_Creature_Sprite_Knight_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/371-frozen-maddival"
@@ -549,7 +549,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Infinity_Frozen_L.webp",
       "image": "images/372-T_Icon_BR_Creature_Sprite_Infinity_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/372-frozen-fin"
@@ -597,7 +597,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Habanero_Frozen_L.webp",
       "image": "images/375-T_Icon_BR_Creature_Sprite_Habanero_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/375-frozen-pepp"
@@ -613,7 +613,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Glitch_Frozen_L.webp",
       "image": "images/376-T_Icon_BR_Creature_Sprite_Glitch_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/376-frozen-glitch"
@@ -629,7 +629,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_Frozen_L.webp",
       "image": "images/377-T_Icon_BR_Creature_Sprite_Durr_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/377-frozen-durrry"
@@ -677,7 +677,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Commando_Frozen_L.webp",
       "image": "images/380-T_Icon_BR_Creature_Sprite_Commando_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/380-frozen-cammo"
@@ -693,7 +693,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Cheer_Frozen_L.webp",
       "image": "images/381-T_Icon_BR_Creature_Sprite_Cheer_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/381-frozen-chiri"
@@ -709,7 +709,7 @@
       "season": "44",
       "season_name": "∞ S1",
       "is_new": true,
-      "unreleased": true,
+      "unreleased": false,
       "image_url": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Burdee_Frozen_L.webp",
       "image": "images/382-T_Icon_BR_Creature_Sprite_Burdee_Frozen_L.webp",
       "page_url": "https://fortnite.gg/sprites/382-frozen-burdie"
